@@ -1,0 +1,34 @@
+2026-12-18T05:47:09+00:00 | SERVER_START | peer=127.0.0.1:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T05:58:30+00:00 | SERVER_START | peer=127.0.0.1:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T06:00:51+00:00 | SERVER_STOP  | peer=127.0.0.1:9090 | user=- | dept=- | shutdown complete
+2026-12-18T06:02:50+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T06:37:55+00:00 | CONNECT      | peer=192.168.137.65:52452 | user=phone | dept=engineering | authenticated
+2026-12-18T06:40:31+00:00 | SERVER_STOP  | peer=0.0.0.0:9090 | user=- | dept=- | shutdown complete
+2026-12-18T06:44:17+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T06:50:51+00:00 | SERVER_STOP  | peer=0.0.0.0:9090 | user=- | dept=- | shutdown complete
+2026-12-18T07:08:04+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T07:08:38+00:00 | CONNECT      | peer=192.168.137.65:52741 | user=phone | dept=engineering | authenticated
+2026-12-18T07:10:55+00:00 | UPLOAD       | peer=192.168.137.65:52741 | user=phone | dept=engineering | file=protocol.py size=5982 sha256=84fe7f8691ff97bd0ac4e8a80b44e50800b59b6bf8fb86c1583097da3019398a
+2026-12-18T07:11:10+00:00 | LIST         | peer=192.168.137.65:52741 | user=phone | dept=engineering | count=1
+2026-12-18T07:11:14+00:00 | LIST         | peer=192.168.137.65:52741 | user=phone | dept=engineering | count=1
+2026-12-18T07:13:27+00:00 | DISCONNECT   | peer=192.168.137.65:52741 | user=phone | dept=engineering | requested QUIT
+2026-12-18T07:13:33+00:00 | SERVER_STOP  | peer=0.0.0.0:9090 | user=- | dept=- | shutdown complete
+2026-12-18T08:56:06+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=- | dept=- | storage=shared_files
+2026-12-18T08:59:53+00:00 | CONNECT      | peer=192.168.137.65:53160 | user=phone | dept=engineering | authenticated
+2026-12-18T09:19:33+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=web | dept=hotspot | web_share storage=shared_files
+2026-12-18T09:20:10+00:00 | SERVER_START | peer=0.0.0.0:9090 | user=web | dept=hotspot | web_share storage=shared_files
+2026-12-18T09:20:23+00:00 | CONNECT      | peer=127.0.0.1:59667 | user=web | dept=hotspot | http web ui connected
+2026-12-18T09:20:23+00:00 | TEXT         | peer=127.0.0.1:59668 | user=web | dept=hotspot | message='smoke-msg-806977ac'
+2026-12-18T09:20:23+00:00 | UPLOAD       | peer=127.0.0.1:59670 | user=web | dept=hotspot | file=smoke_raw_3160ac65.bin size=71803 sha256=4b7fa360a7489e60d79d724fa769bd98d31ac997bda0644f8635e27ad46ebb11
+2026-12-18T09:20:24+00:00 | DOWNLOAD     | peer=127.0.0.1:59671 | user=web | dept=hotspot | file=smoke_raw_3160ac65.bin size=71803 sha256=4b7fa360a7489e60d79d724fa769bd98d31ac997bda0644f8635e27ad46ebb11
+2026-12-18T09:20:24+00:00 | UPLOAD       | peer=127.0.0.1:59672 | user=web | dept=hotspot | file=smoke_mp_fba0f92e.bin size=71725 sha256=f5587866e8a3b7d946ff263c74431ab039a8219e10044a6b29808f542306b6f1
+2026-12-18T09:20:24+00:00 | DOWNLOAD     | peer=127.0.0.1:59673 | user=web | dept=hotspot | file=smoke_mp_fba0f92e.bin size=71725 sha256=f5587866e8a3b7d946ff263c74431ab039a8219e10044a6b29808f542306b6f1
+2026-12-18T09:25:51+00:00 | CONNECT      | peer=192.168.137.65:60315 | user=web | dept=hotspot | http web ui connected
+2026-12-18T09:26:17+00:00 | TEXT         | peer=192.168.137.65:60315 | user=web | dept=hotspot | message='Hi'
+2026-12-18T09:26:37+00:00 | TEXT         | peer=192.168.137.65:60315 | user=web | dept=hotspot | message='Hiiiii byeeee'
+2026-12-18T09:27:00+00:00 | DOWNLOAD     | peer=192.168.137.65:60315 | user=web | dept=hotspot | file=protocol.py size=5982 sha256=84fe7f8691ff97bd0ac4e8a80b44e50800b59b6bf8fb86c1583097da3019398a
+2026-12-18T09:31:12+00:00 | CONNECT      | peer=192.168.137.168:63326 | user=web | dept=hotspot | http web ui connected
+2026-12-18T09:31:20+00:00 | TEXT         | peer=192.168.137.168:63326 | user=web | dept=hotspot | message='hiiii'
+2026-12-18T09:40:58+00:00 | TEXT         | peer=127.0.0.1:59371 | user=web | dept=hotspot | message='hi'
+2026-12-18T09:41:19+00:00 | TEXT         | peer=127.0.0.1:59371 | user=web | dept=hotspot | message='this message is from the same laptop where the server is running.'
+2026-12-18T09:41:39+00:00 | TEXT         | peer=192.168.137.65:49155 | user=web | dept=hotspot | message='This message is from iOS device'

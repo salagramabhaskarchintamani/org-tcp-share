@@ -1,0 +1,20 @@
+# Shared runtime storage (keep directory structure without committing shared files)
+shared_files/*
+!shared_files/.gitkeep
+
+# Audit and runtime logs
+transfer_audit.log
+*.log
+
+# Local test / client download artifacts
+downloads/
+sample.txt
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
